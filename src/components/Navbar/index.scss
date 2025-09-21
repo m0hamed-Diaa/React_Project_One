@@ -1,0 +1,12 @@
+.navbar-list {
+    background-color: #bf4080 !important;
+    margin: 10px;
+    padding: 10px;
+    & li a {
+        text-decoration: none;
+        // border-bottom: 2px solid white;
+        &:hover {
+            color: black;
+        }
+    }
+}
